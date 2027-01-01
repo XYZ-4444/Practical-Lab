@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://practicallab-qkf8imgn4-xyz-ac77.vercel.app/
